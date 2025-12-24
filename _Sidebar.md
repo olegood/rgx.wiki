@@ -4,4 +4,4 @@
 
 ## Development
 
-* [[Development/COMMITS]]
+* [[COMMITS]]
